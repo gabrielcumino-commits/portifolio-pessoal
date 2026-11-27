@@ -1,19 +1,20 @@
 {
   "meta": {
-    "title": "Gabriel Vianna Cumino | Engenharia de Software",
-    "description": "Portfólio de Gabriel Vianna Cumino, estudante de Engenharia de Software na FIAP e desenvolvedor full stack."
+    "title": "Gabriel Cumino — Engenharia de Software",
+    "description": "Portfólio de Gabriel Cumino, estudante de Engenharia de Software na FIAP. Projetos com Python, JavaScript, React, SQL e Tailwind."
   },
   "nav": {
     "about": "Sobre",
     "projects": "Projetos",
     "skills": "Skills",
     "experience": "Experiência",
-    "education": "Formação",
-    "achievements": "Conquistas",
-    "contact": "Contato",
-    "menu": "Abrir menu"
+    "contact": "Contato"
   },
-  "footer": {
-    "role": "Estudante de Engenharia de Software @ FIAP"
+  "hero": {
+    "title": "Oi, eu sou o Gabriel.",
+    "role": "Estudante de Engenharia de Software na FIAP, trabalhando com Python, JavaScript, React, SQL e Tailwind.",
+    "cta": "Ver projetos",
+    "contact": "Falar comigo",
+    "avatarAlt": "Retrato de Gabriel Cumino"
   }
 }

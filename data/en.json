@@ -1,19 +1,20 @@
 {
   "meta": {
-    "title": "Gabriel Vianna Cumino | Software Engineering",
-    "description": "Portfolio of Gabriel Vianna Cumino, Software Engineering student at FIAP and full stack web developer."
+    "title": "Gabriel Cumino — Software Engineering",
+    "description": "Portfolio of Gabriel Cumino, a Software Engineering student at FIAP. Projects with Python, JavaScript, React, SQL and Tailwind."
   },
   "nav": {
     "about": "About",
     "projects": "Projects",
     "skills": "Skills",
     "experience": "Experience",
-    "education": "Education",
-    "achievements": "Achievements",
-    "contact": "Contact",
-    "menu": "Open menu"
+    "contact": "Contact"
   },
-  "footer": {
-    "role": "Software Engineering student @ FIAP"
+  "hero": {
+    "title": "Hi, I'm Gabriel.",
+    "role": "Software Engineering student at FIAP, working with Python, JavaScript, React, SQL and Tailwind.",
+    "cta": "See projects",
+    "contact": "Get in touch",
+    "avatarAlt": "Portrait of Gabriel Cumino"
   }
 }
